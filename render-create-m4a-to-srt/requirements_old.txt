@@ -10,7 +10,7 @@ SpeechRecognition==3.10.0
 
 # Whisper dependencies (CPU optimized for Render)
 openai-whisper==20231117
-torch==2.0.1+cpu --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.13.0 --extra-index-url https://download.pytorch.org/whl/cpu
 torchaudio==2.0.2+cpu --extra-index-url https://download.pytorch.org/whl/cpu
 
 # Core ML libraries
